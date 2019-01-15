@@ -11,18 +11,15 @@
   * Sounds folder, contains: mecTheme.ogg
     > Feel free to move (or delete, if you're brave) the README.md file and any other github-created files; they're extraneous and the game runs fine without it
 5. Run the game
-    > (*see [Gameplay](https://github.com/Ryftrr/mec_tcg/wiki/Gameplay) wiki page)
 
 ## MacOS
 1. Download the repository as a .zip archive
 2. Move the .zip file to a good location (i.e. Desktop\`insert root folder name`)
-    > Again, this is kind of optional; it's up to the user
 3. Double-click the .zip file, or right click and select Open With -> Archive Utility
 4. Make sure the following files are there:
   * MosEisleyCardtina.py
   * Deck.py
   * Graphics folder, contains: cards | misc | profiles folders
   * Sounds folder, contains: mecTheme.ogg
-    > You may still delete extraneous files
 5. Run the game
     > see also: [Gameplay](https://github.com/Ryftrr/mec_tcg/wiki/Gameplay#starting-the-game)
